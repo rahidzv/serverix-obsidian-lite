@@ -1,0 +1,58 @@
+@import './css/components.css';
+
+@tailwind components;
+@tailwind utilities;
+
+body.pt-theme-editor .content-wrapper {
+    width: auto;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: hidden;
+    box-sizing: border-box;
+    background-color: rgb(var(--color-surface-900));
+}
+
+body.pt-theme-editor {
+    background-color: rgb(var(--color-surface-950));
+}
+
+body.pt-theme-editor .content-wrapper > .content,
+body.pt-theme-editor .content-wrapper > .content-header {
+    max-width: 100%;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+}
+
+body.pt-theme-editor .content-header > h1 {
+    color: #fff;
+    font-weight: 600;
+}
+
+body.pt-theme-editor .content-header > h1 > small,
+body.pt-theme-editor .content-header .breadcrumb,
+body.pt-theme-editor .content-header .breadcrumb a {
+    color: rgba(255, 255, 255, 0.45);
+}
+
+body.pt-theme-editor .content-header .breadcrumb {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 0.75rem;
+}
+
+body.pt-theme-editor .box,
+body.pt-theme-editor .main-footer {
+    background-color: transparent;
+    border-color: rgba(255, 255, 255, 0.08);
+    box-shadow: none;
+    color: rgba(255, 255, 255, 0.45);
+}
+
+body.pt-theme-editor .main-footer a {
+    color: rgb(var(--color-primary-400));
+}
+
+#theme-settings {
+    display: block;
+    width: 100%;
+    min-width: 0;
+}

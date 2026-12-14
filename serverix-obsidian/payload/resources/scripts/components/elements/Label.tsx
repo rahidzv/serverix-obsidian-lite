@@ -1,0 +1,9 @@
+import styled from 'styled-components/macro';
+import tw from 'twin.macro';
+
+const Label = styled.label<{ isLight?: boolean }>`
+    ${tw`block text-xs uppercase tracking-wider text-neutral-300 mb-1 sm:mb-2`};
+    ${(props) => props.isLight && tw`text-neutral-200`};
+`;
+
+export default Label;

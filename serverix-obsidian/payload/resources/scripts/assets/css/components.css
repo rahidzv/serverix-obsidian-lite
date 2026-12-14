@@ -1,0 +1,61 @@
+@layer components {
+    .sx-card {
+        @apply rounded-2xl border border-slate-200 bg-white/80 shadow-sm backdrop-blur-md dark:border-white/10 dark:bg-white/5 dark:shadow-none;
+    }
+
+    .sx-tile {
+        @apply flex flex-none items-center justify-center bg-primary-500/10 text-primary-600 dark:bg-gradient-to-br dark:from-primary-600/40 dark:to-accent-600/20 dark:text-primary-200;
+    }
+
+    .sx-mark {
+        @apply flex flex-none items-center justify-center bg-gradient-to-br from-primary-500 to-accent-600 font-semibold text-white;
+    }
+
+    .sx-eyebrow {
+        @apply text-[0.65rem] font-semibold uppercase tracking-[0.15em] text-slate-500 dark:text-white/40;
+    }
+
+    .sx-field {
+        @apply w-full rounded-xl border border-white/10 bg-black/30 px-3 py-2 text-sm text-white outline-none transition-colors duration-150 focus:border-primary-500;
+    }
+
+    .sx-nav-link {
+        @apply relative flex w-full items-center rounded-xl border border-transparent py-2.5 text-sm font-medium text-slate-600 no-underline transition-colors duration-200 hover:bg-slate-100 hover:text-slate-900 dark:text-white/50 dark:hover:bg-white/5 dark:hover:text-white;
+    }
+
+    .sx-nav-link.is-active {
+        @apply border-primary-500/30 bg-primary-500/10 font-bold text-primary-700 dark:border-white/10 dark:bg-gradient-to-r dark:from-primary-600/30 dark:to-accent-600/10 dark:font-medium dark:text-white;
+    }
+
+    .sx-nav-marker {
+        @apply absolute left-0 h-6 w-[3px] rounded-r-full bg-gradient-to-b from-primary-400 to-accent-500 opacity-0 transition-opacity duration-200;
+    }
+
+    .sx-nav-link.is-active .sx-nav-marker {
+        @apply opacity-100;
+    }
+
+    .sx-action {
+        @apply flex h-9 w-9 flex-none items-center justify-center rounded-xl border border-transparent text-slate-600 no-underline transition-colors duration-150 hover:bg-slate-100 hover:text-slate-900 dark:text-white/50 dark:hover:bg-white/10 dark:hover:text-white;
+    }
+
+    .sx-action.is-active {
+        @apply border-primary-500/30 bg-primary-500/10 text-primary-700 dark:border-white/10 dark:bg-gradient-to-br dark:from-primary-600/40 dark:to-accent-600/20 dark:text-white;
+    }
+
+    .sx-power {
+        @apply flex-1 rounded-xl border px-4 py-2 text-xs font-semibold uppercase tracking-widest transition-all duration-200 enabled:hover:scale-[1.02] enabled:active:scale-100 disabled:cursor-not-allowed disabled:opacity-40 disabled:shadow-none dark:border-white/10 dark:shadow-lg dark:backdrop-blur-md;
+    }
+
+    .sx-power-start {
+        @apply border-emerald-300 bg-emerald-100 text-emerald-800 enabled:hover:bg-emerald-200 dark:bg-emerald-500/10 dark:text-emerald-200 dark:shadow-emerald-500/10 dark:enabled:hover:border-emerald-500/40 dark:enabled:hover:bg-emerald-500/[0.18] dark:enabled:hover:shadow-emerald-500/20;
+    }
+
+    .sx-power-restart {
+        @apply border-amber-300 bg-amber-100 text-amber-900 enabled:hover:bg-amber-200 dark:bg-primary-500/10 dark:text-primary-200 dark:shadow-primary-500/10 dark:enabled:hover:border-primary-500/40 dark:enabled:hover:bg-primary-500/[0.18] dark:enabled:hover:shadow-primary-500/20;
+    }
+
+    .sx-power-stop {
+        @apply border-rose-300 bg-rose-100 text-rose-900 enabled:hover:bg-rose-200 dark:bg-red-500/10 dark:text-red-200 dark:shadow-red-500/10 dark:enabled:hover:border-red-500/40 dark:enabled:hover:bg-red-500/[0.18] dark:enabled:hover:shadow-red-500/20;
+    }
+}

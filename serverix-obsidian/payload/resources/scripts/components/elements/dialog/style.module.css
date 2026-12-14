@@ -1,0 +1,40 @@
+.container {
+    @apply flex min-h-full items-center justify-center p-4 text-center;
+}
+
+.panel {
+    @apply relative rounded-2xl max-w-xl w-full mx-auto text-left;
+    @apply border border-white/10 bg-obsidian-850 backdrop-blur-xl shadow-2xl;
+}
+
+.title {
+    @apply font-header text-xl font-medium mb-2 text-gray-50 pr-4;
+}
+
+.close_icon {
+    @apply w-5 h-5 group-hover:rotate-90 transition-transform duration-150;
+}
+
+.dialog_icon {
+    @apply flex items-center justify-center w-10 h-10 rounded-xl mr-4;
+
+    &.danger {
+        @apply bg-red-500/20 text-red-300;
+    }
+
+    &.warning {
+        @apply bg-amber-500/20 text-amber-300;
+    }
+
+    &.success {
+        @apply bg-emerald-500/20 text-emerald-300;
+    }
+
+    &.info {
+        @apply bg-primary-500/20 text-primary-200;
+
+        :global([data-theme='light']) & {
+            @apply bg-primary-500/10 text-primary-600;
+        }
+    }
+}

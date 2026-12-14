@@ -1,0 +1,95 @@
+.button {
+    @apply px-4 py-2 inline-flex items-center justify-center;
+    @apply rounded-xl text-base font-semibold transition-all duration-150;
+    @apply focus:ring-2 focus:ring-offset-2 focus:ring-offset-obsidian-900 focus:ring-opacity-60;
+
+    &.small {
+        @apply px-4 py-0 h-8 font-normal text-sm rounded-lg;
+    }
+
+    &.large {
+        @apply px-5 py-3;
+    }
+
+    &.secondary {
+        @apply bg-none border border-white/10 text-gray-50;
+        background-color: rgba(255, 255, 255, 0.05);
+
+        &:disabled {
+            background: transparent !important;
+        }
+    }
+
+    &:disabled {
+        @apply cursor-not-allowed;
+    }
+
+    &.square {
+        @apply p-0 w-12 h-12;
+
+        &.small {
+            @apply w-8 h-8;
+        }
+    }
+}
+
+.primary {
+    @apply bg-gradient-to-r from-primary-600 to-accent-600 text-white;
+    @apply hover:from-primary-500 hover:to-accent-500 focus:ring-primary-500;
+    box-shadow: 0 8px 24px -12px rgb(var(--color-primary-500) / 0.9);
+
+    &.secondary {
+        @apply text-primary-100 border-primary-500/40 hover:text-white;
+
+        :global([data-theme='light']) & {
+            @apply text-primary-700 border-primary-500/40;
+
+            &:hover {
+                @apply text-primary-800;
+            }
+        }
+
+        &:hover,
+        &:active {
+            background-color: rgb(var(--color-primary-500) / 0.2);
+        }
+    }
+
+    &:disabled {
+        @apply from-primary-600/60 to-accent-600/60 text-primary-100/70;
+    }
+}
+
+.text {
+    @apply bg-gray-600 text-gray-50;
+    @apply hover:bg-gray-500 active:bg-gray-500 focus:ring-gray-400;
+
+    &.secondary {
+        &:hover,
+        &:active {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+    }
+
+    &:disabled {
+        @apply bg-gray-600/75 text-gray-200/75;
+    }
+}
+
+.danger {
+    @apply bg-red-600 text-gray-50;
+    @apply hover:bg-red-500 active:bg-red-500 focus:ring-red-400;
+
+    &.secondary {
+        @apply text-red-200 border-red-500/40 hover:text-white;
+
+        &:hover,
+        &:active {
+            background-color: rgba(239, 68, 68, 0.2);
+        }
+    }
+
+    &:disabled {
+        @apply bg-red-600/75 text-red-50/75;
+    }
+}
